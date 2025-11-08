@@ -1,0 +1,16 @@
+{
+    "private": true,
+    "license": "MIT",
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ],
+    "engines": {
+        "yarn": ">=4.11.0",
+        "node": ">=25.1.0"
+    },
+    "packageManager": "yarn@4.11.0",
+    "devDependencies": {
+        "tsconfig-moon": "^1.4.1"
+    }
+}

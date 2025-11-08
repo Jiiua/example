@@ -1,0 +1,12 @@
+{
+    "extends": "./tsconfig.options.json",
+    "files": [],
+    "references": [
+        {
+            "path": "apps/sveltekit"
+        },
+        {
+            "path": "packages/foo"
+        }
+    ]
+}

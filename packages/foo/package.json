@@ -1,0 +1,33 @@
+{
+    "name": "@repo/foo",
+    "version": "0.0.0",
+    "description": "A Node.js package.",
+    "keywords": [
+        "node",
+        "lib"
+    ],
+    "author": "moon",
+    "license": "MIT",
+    "repository": "https://github.com/jiua/examples",
+    "packemon": {
+        "format": "lib",
+        "platform": "node"
+    },
+    "files": [
+        "lib/**/*",
+        "src/**/*"
+    ],
+    "types": "./lib/index.d.ts",
+    "main": "./lib/index.js",
+    "exports": {
+        "./package.json": "./package.json",
+        "./*": {
+            "types": "./lib/*.d.ts",
+            "default": "./lib/*.js"
+        },
+        ".": {
+            "types": "./lib/index.d.ts",
+            "default": "./lib/index.js"
+        }
+    }
+}

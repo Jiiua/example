@@ -1,0 +1,8 @@
+project:
+  name: bar
+  description: The Bar package
+
+type: library
+stack: infrastructure
+language: typescript
+platform: node
